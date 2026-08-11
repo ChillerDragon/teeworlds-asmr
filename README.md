@@ -2,7 +2,7 @@
 
 Basic lightweight teeworlds 0.7 client written in pure assembly. Terminal only (no gui) and no external dependencies. Not even libc.
 
-[![asmr janina](https://raw.githubusercontent.com/ChillerDragon/cdn/refs/heads/master/asmr_janina_spit_paint.jpg)](https://www.youtube.com/watch?v=irZzz8Ul58Q)
+[![asmr janina](https://raw.githubusercontent.com/ChillerDragon/cdn/refs/heads/master/asmr_janina_spit_paint.jpg)](https://www.youtube.com/watch?v=zJyObHhu-fM)
 
 ![teeworlds asmr preview](https://raw.githubusercontent.com/ChillerDragon/cdn/master/teeworlds_asmr.png)
 
